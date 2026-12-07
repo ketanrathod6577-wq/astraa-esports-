@@ -4,165 +4,417 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="ASTRAA ESPORTS - Compete. Conquer. Create History.">
-    <title>ASTRAA ESPORTS | Official</title>
+    <meta name="theme-color" content="#08080d">
+
+    <title>ASTRAA ESPORTS | Beyond The Game</title>
+
+    <meta name="description" content="ASTRAA ESPORTS is an Indian esports organization focused on tournaments, competitive gaming and community development.">
+
+    <link rel="icon" type="image/png" href="astraa-logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- LOADER -->
+    <div class="page-loader" id="loader">
+        <img src="astraa-logo.png" alt="ASTRAA ESPORTS" class="loader-logo">
+        <p>ENTERING THE ASTRAA UNIVERSE</p>
+    </div>
+
     <!-- NAVIGATION -->
     <header class="navbar">
-        <a href="#home" class="logo">
-            ASTRAA<span>ESPORTS</span>
+
+        <a href="#home" class="brand">
+            <img src="astraa-logo.png"
+                 alt="ASTRAA ESPORTS Official Logo"
+                 class="brand-logo">
         </a>
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#tournaments">Tournaments</a>
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home" class="active">Home</a>
             <a href="#about">About</a>
+            <a href="#events">Tournaments</a>
+            <a href="#community">Community</a>
             <a href="#contact">Contact</a>
+
+            <a class="nav-mobile-cta"
+               href="https://discord.gg/astraa-esports-1302510080104726610"
+               target="_blank" rel="noopener">
+                JOIN ASTRAA ↗
+            </a>
         </nav>
 
-        <a href="#tournaments" class="nav-btn">Explore Events</a>
-    </header>
-
-    <!-- HERO SECTION -->
-    <section class="hero" id="home">
-
-        <div class="hero-content">
-            <p class="subtitle">INDIAN ESPORTS ORGANIZATION</p>
-
-            <h1>
-                BEYOND<br>
-                <span>THE GAME.</span>
-            </h1>
-
-            <p class="hero-description">
-                Compete. Conquer. Create History.
-                Welcome to the world of ASTRAA ESPORTS.
-            </p>
-
-            <div class="hero-buttons">
-                <a href="#tournaments" class="primary-btn">
-                    EXPLORE TOURNAMENTS
-                </a>
-
-                <a href="#about" class="secondary-btn">
-                    DISCOVER ASTRAA
-                </a>
-            </div>
-        </div>
-
-        <div class="hero-label">
-            <span>EST.</span> ASTRAA ESPORTS
-        </div>
-
-    </section>
-
-    <!-- ABOUT SECTION -->
-    <section class="about section" id="about">
-
-        <p class="section-label">WHO WE ARE</p>
-
-        <h2>WE BUILD THE <span>COMPETITIVE EDGE.</span></h2>
-
-        <p class="about-text">
-            ASTRAA ESPORTS is an esports organization dedicated to
-            competitive gaming, tournament management, community
-            development and creating opportunities for emerging talent.
-            We aim to build a stronger esports ecosystem.
-        </p>
-
-    </section>
-
-    <!-- TOURNAMENTS -->
-    <section class="tournaments section" id="tournaments">
-
-        <p class="section-label">COMPETE WITH THE BEST</p>
-
-        <h2>OUR <span>TOURNAMENTS</span></h2>
-
-        <div class="tournament-grid">
-
-            <div class="tournament-card">
-                <div class="event-number">01</div>
-                <p class="event-type">PLAYER AUCTION</p>
-                <h3>AUCTION WARZONE</h3>
-                <p>
-                    Build your dream roster and compete
-                    for competitive glory.
-                </p>
-                <a href="#" class="event-link">VIEW EVENT ↗</a>
-            </div>
-
-            <div class="tournament-card">
-                <div class="event-number">02</div>
-                <p class="event-type">NATIONAL COMPETITION</p>
-                <h3>STATE WARS</h3>
-                <p>
-                    Represent your state and fight
-                    for national recognition.
-                </p>
-                <a href="#" class="event-link">VIEW EVENT ↗</a>
-            </div>
-
-            <div class="tournament-card">
-                <div class="event-number">03</div>
-                <p class="event-type">UNDERDOG COMPETITION</p>
-                <h3>UNDERDOGS CUP</h3>
-                <p>
-                    A platform for emerging players
-                    to prove their potential.
-                </p>
-                <a href="#" class="event-link">VIEW EVENT ↗</a>
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- COMMUNITY -->
-    <section class="community section">
-
-        <p class="section-label">BE PART OF THE MOVEMENT</p>
-
-        <h2>YOUR GAME.<br><span>YOUR LEGACY.</span></h2>
-
-        <p>
-            Join the ASTRAA ESPORTS community.
-            Your competitive journey starts here.
-        </p>
-
-        <a href="https://discord.gg/astraa-esports-1302510080104726610"
-           target="_blank" class="primary-btn">
-            JOIN OUR DISCORD
+        <a class="nav-cta"
+           href="https://discord.gg/astraa-esports-1302510080104726610"
+           target="_blank" rel="noopener">
+            JOIN COMMUNITY <span>↗</span>
         </a>
 
-    </section>
+    </header>
 
-    <!-- CONTACT -->
-    <footer id="contact">
+    <main>
 
-        <div class="footer-logo">
-            ASTRAA<span> ESPORTS</span>
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="hero-grid"></div>
+            <div class="hero-glow"></div>
+
+            <div class="hero-logo-panel">
+                <img src="astraa-logo.png"
+                     alt="ASTRAA ESPORTS Logo">
+            </div>
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    <span class="live-dot"></span>
+                    INDIAN ESPORTS ORGANIZATION
+                </div>
+
+                <h1>
+                    BEYOND<br>
+                    THE <span>GAME.</span>
+                </h1>
+
+                <p class="hero-description">
+                    We create competitive opportunities, build communities
+                    and give emerging talent a platform to rise.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#events" class="button button-primary">
+                        EXPLORE TOURNAMENTS <span>↗</span>
+                    </a>
+
+                    <a href="#about" class="button button-outline">
+                        DISCOVER ASTRAA
+                    </a>
+
+                </div>
+
+                <div class="hero-bottom">
+                    <span>COMPETE. CONQUER. CREATE HISTORY.</span>
+                    <span class="hero-index">01 / 04</span>
+                </div>
+
+            </div>
+
+            <div class="hero-side-text">
+                ASTRAA ESPORTS — INDIA
+            </div>
+
+        </section>
+
+        <!-- BRAND STRIP -->
+        <div class="brand-strip">
+            <span>COMPETITION</span>
+            <i>✦</i>
+            <span>COMMUNITY</span>
+            <i>✦</i>
+            <span>EXCELLENCE</span>
+            <i>✦</i>
+            <span>ESPORTS</span>
         </div>
 
-        <p>Compete. Conquer. Create History.</p>
+        <!-- ABOUT -->
+        <section class="about section-padding" id="about">
 
-        <div class="footer-links">
-            <a href="#home">Home</a>
-            <a href="#tournaments">Tournaments</a>
-            <a href="#about">About</a>
-            <a href="https://discord.gg/astraa-esports-1302510080104726610">
-                Discord
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">01 — WHO WE ARE</p>
+                    <h2>BUILT FOR THE<br><span>COMPETITIVE.</span></h2>
+                </div>
+
+                <div class="section-number">01</div>
+            </div>
+
+            <div class="about-layout">
+
+                <div class="about-main">
+
+                    <p class="about-lead">
+                        More than an organization.<br>
+                        A platform for ambition.
+                    </p>
+
+                    <p class="muted-text">
+                        ASTRAA ESPORTS is an Indian esports organization
+                        focused on competitive tournaments, community
+                        development and opportunities for emerging gaming
+                        talent. We believe every competitor deserves a
+                        platform to showcase their potential.
+                    </p>
+
+                </div>
+
+                <div class="about-card">
+
+                    <div class="about-card-symbol">A.</div>
+
+                    <p>OUR VISION</p>
+
+                    <h3>
+                        MAKE EVERY<br>
+                        COMPETITOR<br>
+                        COUNT.
+                    </h3>
+
+                    <span>ASTRAA ESPORTS</span>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TOURNAMENTS -->
+        <section class="events section-padding" id="events">
+
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">02 — COMPETITIVE ECOSYSTEM</p>
+                    <h2>OUR <span>EVENTS.</span></h2>
+                </div>
+
+                <div class="section-number">02</div>
+            </div>
+
+            <p class="section-intro">
+                Different formats. One competitive spirit.
+                Discover the tournaments of ASTRAA.
+            </p>
+
+            <div class="event-grid">
+
+                <article class="event-card">
+
+                    <div class="event-top">
+                        <span class="event-tag">PLAYER AUCTION FORMAT</span>
+                        <span class="event-id">01</span>
+                    </div>
+
+                    <div class="event-art art-one">
+                        <span>AAW</span>
+                    </div>
+
+                    <div class="event-info">
+                        <p class="event-category">ASTRAA TOURNAMENT SERIES</p>
+
+                        <h3>AUCTION WARZONE</h3>
+
+                        <p>
+                            Build your dream roster through an exciting
+                            player auction and compete for glory.
+                        </p>
+
+                        <a href="#contact" class="text-link">
+                            EVENT INFORMATION ↗
+                        </a>
+                    </div>
+
+                </article>
+
+                <article class="event-card">
+
+                    <div class="event-top">
+                        <span class="event-tag">NATIONAL FORMAT</span>
+                        <span class="event-id">02</span>
+                    </div>
+
+                    <div class="event-art art-two">
+                        <span>SW</span>
+                    </div>
+
+                    <div class="event-info">
+                        <p class="event-category">ASTRAA TOURNAMENT SERIES</p>
+
+                        <h3>STATE WARS</h3>
+
+                        <p>
+                            Represent your state, compete with the best
+                            and chase national recognition.
+                        </p>
+
+                        <a href="#contact" class="text-link">
+                            EVENT INFORMATION ↗
+                        </a>
+                    </div>
+
+                </article>
+
+                <article class="event-card">
+
+                    <div class="event-top">
+                        <span class="event-tag">EMERGING TALENT</span>
+                        <span class="event-id">03</span>
+                    </div>
+
+                    <div class="event-art art-three">
+                        <span>UC</span>
+                    </div>
+
+                    <div class="event-info">
+                        <p class="event-category">ASTRAA TOURNAMENT SERIES</p>
+
+                        <h3>UNDERDOGS CUP</h3>
+
+                        <p>
+                            An opportunity for rising competitors to
+                            prove their skills and make their mark.
+                        </p>
+
+                        <a href="#contact" class="text-link">
+                            EVENT INFORMATION ↗
+                        </a>
+                    </div>
+
+                </article>
+
+            </div>
+        </section>
+
+        <!-- VALUES -->
+        <section class="values section-padding">
+
+            <p class="section-label">03 — WHAT DRIVES US</p>
+
+            <h2>
+                THE ASTRAA<br>
+                <span>STANDARD.</span>
+            </h2>
+
+            <div class="values-grid">
+
+                <div class="value-item">
+                    <span>01</span>
+                    <h3>COMPETITION</h3>
+                    <p>
+                        Creating meaningful competitive opportunities.
+                    </p>
+                </div>
+
+                <div class="value-item">
+                    <span>02</span>
+                    <h3>COMMUNITY</h3>
+                    <p>
+                        Building a connected and supportive ecosystem.
+                    </p>
+                </div>
+
+                <div class="value-item">
+                    <span>03</span>
+                    <h3>OPPORTUNITY</h3>
+                    <p>
+                        Helping emerging talent find its platform.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- COMMUNITY -->
+        <section class="community section-padding" id="community">
+
+            <div class="community-inner">
+
+                <p class="section-label">04 — JOIN THE MOVEMENT</p>
+
+                <h2>
+                    YOUR GAME.<br>
+                    <span>YOUR LEGACY.</span>
+                </h2>
+
+                <p>
+                    Connect with competitors, follow our events
+                    and become part of the ASTRAA community.
+                </p>
+
+                <a href="https://discord.gg/astraa-esports-1302510080104726610"
+                   target="_blank"
+                   rel="noopener"
+                   class="button button-primary">
+                    JOIN OUR DISCORD <span>↗</span>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact section-padding" id="contact">
+
+            <div>
+                <p class="section-label">05 — GET IN TOUCH</p>
+
+                <h2>
+                    LET'S BUILD<br>
+                    <span>SOMETHING.</span>
+                </h2>
+            </div>
+
+            <div class="contact-content">
+
+                <p>
+                    Interested in sponsorships, partnerships,
+                    tournament participation or working with ASTRAA?
+                    Connect with our organization.
+                </p>
+
+                <a href="https://discord.gg/astraa-esports-1302510080104726610"
+                   target="_blank"
+                   rel="noopener"
+                   class="text-link">
+                    CONTACT ASTRAA ↗
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-top">
+
+            <a href="#home" class="brand footer-brand">
+                <img src="astraa-logo.png"
+                     alt="ASTRAA ESPORTS Official Logo"
+                     class="brand-logo">
             </a>
+
+            <p>COMPETE. CONQUER. CREATE HISTORY.</p>
+
         </div>
 
-        <p class="copyright">
-            © 2026 ASTRAA ESPORTS. All Rights Reserved.
-        </p>
+        <div class="footer-bottom">
+
+            <span>
+                © <span id="year"></span> ASTRAA ESPORTS.
+            </span>
+
+            <span>BUILT FOR THE COMPETITIVE.</span>
+
+            <a href="#home">BACK TO TOP ↑</a>
+
+        </div>
 
     </footer>
 
