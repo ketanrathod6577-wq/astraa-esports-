@@ -1,35 +1,21 @@
 document.addEventListener("DOMContentLoaded", () => {
-    const loader = document.getElementById("loader");
     const menuToggle = document.getElementById("menuToggle");
     const navLinks = document.getElementById("navLinks");
     const year = document.getElementById("year");
-
-    // Hide the loading screen after the page finishes loading
-    function hideLoader() {
-        loader?.classList.add("hidden");
-    }
-
-    window.addEventListener("load", () => {
-        window.setTimeout(hideLoader, 450);
-    });
-
-    if (document.readyState === "complete") {
-        window.setTimeout(hideLoader, 450);
-    }
+    const registrationForm = document.getElementById("registrationForm");
 
     // Footer year
     if (year) {
         year.textContent = new Date().getFullYear();
     }
 
-    // Close the mobile menu
+    // Mobile navigation
     function closeMenu() {
         menuToggle?.classList.remove("open");
         navLinks?.classList.remove("open");
         menuToggle?.setAttribute("aria-expanded", "false");
     }
 
-    // Toggle the mobile menu
     menuToggle?.addEventListener("click", () => {
         if (!navLinks) {
             return;
@@ -40,34 +26,27 @@ document.addEventListener("DOMContentLoaded", () => {
         menuToggle.setAttribute("aria-expanded", String(isOpen));
     });
 
-    // Close the menu after selecting a navigation link
     navLinks?.querySelectorAll("a").forEach((link) => {
         link.addEventListener("click", closeMenu);
     });
 
-    // Close the menu with Escape
     document.addEventListener("keydown", (event) => {
         if (event.key === "Escape") {
             closeMenu();
         }
     });
 
-    // Close the menu when the viewport becomes desktop-sized
     window.addEventListener("resize", () => {
         if (window.innerWidth > 720) {
             closeMenu();
         }
     });
 
-    // Add reveal animations
+    // Scroll reveal animations
     const revealElements = document.querySelectorAll(
-        ".section-heading, " +
-        ".about-main, " +
-        ".about-card, " +
-        ".event-card, " +
-        ".value-item, " +
-        ".community-inner, " +
-        ".contact-content"
+        ".section-heading, .about-main, .about-card, .event-card, " +
+        ".value-item, .community-inner, .contact-content, " +
+        ".registration-form, .follow-card"
     );
 
     revealElements.forEach((element) => {
@@ -86,9 +65,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     observer.unobserve(entry.target);
                 });
             },
-            {
-                threshold: 0.12
-            }
+            { threshold: 0.12 }
         );
 
         revealElements.forEach((element) => {
@@ -100,7 +77,7 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    // Highlight the current section in desktop and mobile navigation
+    // Active navigation section
     const sections = document.querySelectorAll("main section[id]");
     const navItems = document.querySelectorAll(
         '.nav-links a[href^="#"]'
@@ -115,10 +92,9 @@ document.addEventListener("DOMContentLoaded", () => {
                     }
 
                     navItems.forEach((link) => {
-                        const target = link.getAttribute("href");
                         link.classList.toggle(
                             "active",
-                            target === `#${entry.target.id}`
+                            link.getAttribute("href") === `#${entry.target.id}`
                         );
                     });
                 });
@@ -134,7 +110,22 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    // Report a missing image to the browser console
+    // Registration form placeholder protection
+    if (registrationForm) {
+        registrationForm.addEventListener("submit", (event) => {
+            event.preventEvent = true;
+            event.preventDefault();
+
+            const status = document.getElementById("registrationStatus");
+
+            if (status) {
+                status.textContent =
+                    "Registration is not open yet. This preview form cannot store or submit entries.";
+            }
+        });
+    }
+
+    // Missing image diagnostics
     document.querySelectorAll("img").forEach((image) => {
         image.addEventListener("error", () => {
             console.error("ASTRAA image could not load:", image.src);
